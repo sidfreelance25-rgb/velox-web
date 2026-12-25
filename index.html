@@ -1,557 +1,310 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Velox Web — Web Design for Growing Businesses</title>
-  <meta name="description" content="Bespoke automation, high-performance web design, and custom web applications for growing businesses. Built around how your business actually works — not picked from a package menu.">
-  
-  <!-- Spline & Google Fonts Preconnects -->
-  <link rel="preconnect" href="https://my.spline.design/">
-  <link rel="preconnect" href="https://prod.spline.design/">
-  <link rel="dns-prefetch" href="https://my.spline.design/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css">
-
-  <!-- GSAP Animation Libraries -->
-  <script src="assets/gsap.min.js"></script>
-  <script src="assets/ScrollTrigger.min.js"></script>
-  <script>
-    // Fallback if local scripts fail to load
-    if (typeof gsap === 'undefined') {
-      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"><\/script>');
-      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"><\/script>');
-    }
-  </script>
-</head>
-<body>
-
-  <!-- ANIMATED BACKGROUND -->
-  <div id="bg-canvas">
-    <div class="bg-orb-mid"></div>
-  </div>
-
-  <!-- SPLINE 3D BACKGROUND -->
-  <div class="spline-bg-container">
-    <iframe id="spline-iframe" 
-            src="assets/saved_resource.html" 
-            title="Interactive 3D Radial Background"
-            loading="lazy"></iframe>
-  </div>
-
-  <!-- CURSOR GLOW -->
-  <div id="cursor-glow"></div>
-
-  <!-- FIXED NAVIGATION -->
-  <nav id="nav">
-    <a href="#" class="logo">Velox<span class="logo-accent">Web</span></a>
-    <div class="nav-right">
-      <a href="#portfolio" class="nav-link">Work</a>
-      <a href="#services" class="nav-link">Services</a>
-      <a href="#process" class="nav-link">Process</a>
-      <a href="#contact" class="nav-cta">Get a Free Audit</a>
-    </div>
-  </nav>
-
-  <!-- 01 HERO -->
-  <section id="hero">
-    <div class="hero-content">
-      <p class="hero-tag">Website · E-commerce · Shopify · Automation · Custom Software</p>
-      <h1 class="hero-title">Automate your business.<br><span>Stop doing it manually.</span></h1>
-      <div class="hero-line"></div>
-      <p class="hero-sub">Custom websites, e-commerce stores, Shopify shops, business automation &amp; custom software for growing businesses — built directly with the founder.</p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn-primary">Book a call</a>
-        <a href="#portfolio" class="btn-ghost">See the work</a>
-      </div>
-    </div>
-    <div class="scroll-cue">
-      <div class="scroll-arrow"></div>
-    </div>
-  </section>
-
-  <!-- 02 WORK / PORTFOLIO -->
-  <div id="portfolio" class="section-block portfolio-reels-section">
-    <div class="wrap portfolio-reels-wrap">
-      <div class="work-head reveal" data-slide-up>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Velox Web — Independent Web Design & Development Studio</title>
+    <meta
+      name="description"
+      content="Explore Velox Web’s custom websites, online stores and business apps. Independent studio based in India, working worldwide."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top" class="home">
+    <header>
+      <a class="logo" href="./" aria-label="Velox Web home"
+        ><svg viewBox="0 0 46 34" aria-hidden="true">
+          <path d="M0 2h11l8 17L30 2h6L17 32h-3zM39 2h7L27 32h-7z" /></svg
+        >Velox</a
+      >
+      <nav id="nav">
+        <a href="#portfolio">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn" href="#contact"
+        >Let’s talk
+        <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" /></svg
+      ></a>
+      <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    </header>
+    <main>
+      <section class="hero sky">
+        <div class="flight" aria-hidden="true">
+          <svg viewBox="0 0 660 460">
+            <path
+              class="trail"
+              d="M675 385C488 490 126 358 166 258C196 183 280 276 178 314S-22 271 156 188Q214 161 330 129"
+            />
+            <g class="plane">
+              <path fill="#e0e7f1" d="M247 104 566 27 346 144Z" />
+              <path fill="#8a9ebb" d="M346 144 566 27 370 208Z" />
+              <path fill="#596980" d="M370 208 397 153 453 175Z" />
+              <path fill="#fffefa" d="M370 149 566 27 466 209Z" />
+              <path fill="white" d="M247 104 566 27 301 122Z" />
+              <path fill="#f9fafc" d="M301 122 566 27 346 144Z" />
+              <path fill="#e3e7f1" d="M370 149 370 208 398 166Z" />
+            </g>
+          </svg>
+        </div>
+        <div class="intro">
+          <div class="status">Available for new projects</div>
+          <h1>Websites that<br /><em>feel alive.</em></h1>
+          <p>We’re an independent web studio building fast, distinctive websites for growing brands.</p>
+          <div class="actions">
+            <a class="btn" href="#contact"
+              >Start a project
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" /></svg></a
+            ><a class="btn clear" href="#portfolio"
+              >View work
+              <span class="down"
+                ><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 16 16 4M4 4h12v12" /></svg></span
+            ></a>
+          </div>
+        </div>
+        <div class="base">
+          <a href="#portfolio"><span class="mouse"></span>Scroll to explore</a>
+          <button id="sound" aria-pressed="false">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span
+            ><span>Sound off</span>
+          </button>
+        </div>
+      </section>
+      <section class="wrap" id="portfolio">
+        <h2>Selected <em>work</em></h2>
+        <div class="grid">
+          <article id="velocity-moto">
+            <a href="portfolio.html#velocity-moto"
+              ><div class="visual">
+                <img
+                  loading="lazy"
+                  src="assets/velocity.webp"
+                  alt="Velocity Moto homepage with orange motorcycle"
+                />
+              </div>
+              <h3>
+                <span>Velocity Moto</span><small>Brand website</small
+                ><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 16 16 4M4 4h12v12" />
+                </svg></h3
+            ></a>
+          </article>
+          <article id="tradedesk">
+            <a href="portfolio.html#tradedesk"
+              ><div class="visual">
+                <div class="board">
+                  <strong>TradeDesk</strong><small>Today’s schedule</small
+                  ><span>09:00　 Pipe repair　 ✓</span><span>11:30　 Installation</span
+                  ><span>14:00　 Site visit</span>
+                </div>
+              </div>
+              <h3>
+                <span>TradeDesk</span><small>Web application</small
+                ><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 16 16 4M4 4h12v12" />
+                </svg></h3
+            ></a>
+          </article>
+          <article id="lumiere">
+            <a href="portfolio.html#lumiere"
+              ><div class="visual"><em>Lumière</em></div>
+              <h3>
+                <span>Lumière Studio</span><small>Clinic website</small
+                ><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 16 16 4M4 4h12v12" />
+                </svg></h3
+            ></a>
+          </article>
+          <article id="replybot">
+            <a href="portfolio.html#replybot"
+              ><div class="visual">
+                <div class="chat">
+                  <span>Any slots tomorrow?</span><span>Yes, 10 am or 2 pm?</span
+                  ><span>10 am, please!</span>
+                </div>
+              </div>
+              <h3>
+                <span>ReplyBot</span><small>Automation</small
+                ><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 16 16 4M4 4h12v12" />
+                </svg></h3
+            ></a>
+          </article>
+        </div>
+        <a class="btn" href="portfolio.html"
+          >All projects
+          <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M4 16 16 4M4 4h12v12" /></svg
+        ></a>
+      </section>
+      <section class="split wrap" id="services">
+        <h2>Our <em>services</em></h2>
         <div>
-          <p class="work-idx"><b>01</b> selected work</p>
-          <h2 class="hdg">Swipe the <span style="color:#FF6B00">work</span></h2>
-          <p class="bdy work-lede">Proof first — four featured builds. Swipe up for the next site, then open the full portfolio.</p>
+          <details>
+            <summary>Website design</summary>
+            <p>
+              We map your pages, write clear calls to action and design mobile and desktop layouts around
+              your brand.
+            </p>
+          </details>
+          <details>
+            <summary>Development</summary>
+            <p>
+              We build responsive sites with accessible navigation, optimized images, search-friendly
+              markup and a content editor when needed.
+            </p>
+          </details>
+          <details>
+            <summary>E-commerce</summary>
+            <p>
+              We set up Shopify storefronts, product collections, payments and shipping, then walk you
+              through your first order.
+            </p>
+          </details>
+          <details>
+            <summary>Apps & automation</summary>
+            <p>
+              We connect forms, WhatsApp, bookings and internal dashboards so your team spends less time
+              copying information.
+            </p>
+          </details>
         </div>
-        <a class="work-all" href="portfolio.html">View all ↗</a>
-      </div>
-
-      <div class="reels" data-reels>
-        <div class="reels-track" id="reels-track" tabindex="0" aria-label="Portfolio reels — scroll or swipe up">
-          <div class="reels-slider" id="reels-slider">
-          <!-- 01 -->
-          <article class="reel" data-reel>
-            <div class="reel-frame">
-              <div class="reel-chrome" aria-hidden="true"><i></i><i></i><i></i><span>velocitymoto.studio</span></div>
-              <div class="reel-screen">
-                <img src="assets/moto1.png" alt="Velocity Moto landing page" loading="lazy">
-              </div>
-            </div>
-            <div class="reel-meta">
-              <div class="reel-meta__top">
-                <span class="reel-n">01 / 04</span>
-                <span class="reel-tag">Brand website</span>
-              </div>
-              <h3 class="reel-title">Velocity Moto</h3>
-              <p class="reel-desc">Cinematic landing page for a premium motorcycle brand — motion, product story, enquire CTA.</p>
-              <div class="reel-btns">
-                <a class="reel-btn reel-btn--solid" href="portfolio.html#velocity-moto">Details</a>
-                <a class="reel-btn" href="portfolio.html#velocity-moto">Case study</a>
-                <a class="reel-btn" href="#contact">Get similar</a>
-              </div>
-            </div>
+      </section>
+      <section class="wrap" id="pricing">
+        <h2>Project <em>pricing</em></h2>
+        <p>
+          Every build includes responsive design, browser testing and launch support. Hosting, domains
+          and paid apps are separate.
+        </p>
+        <div class="plans">
+          <article>
+            <h3>Landing page</h3>
+            <small>From</small><strong>₹15,000</strong>
+            <ul>
+              <li>One custom page</li>
+              <li>Contact form</li>
+              <li>Basic SEO & analytics</li>
+            </ul>
+            <a class="btn" href="#contact" data-plan="Landing page"
+              >Enquire
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" /></svg
+            ></a>
           </article>
-
-          <!-- 02 -->
-          <article class="reel" data-reel>
-            <div class="reel-frame">
-              <div class="reel-chrome" aria-hidden="true"><i></i><i></i><i></i><span>app.tradedesk.io</span></div>
-              <div class="reel-screen reel-screen--mock">
-                <div class="landing-mock landing-mock--book">
-                  <header class="lm-nav"><strong>TradeDesk</strong><span>Book a visit</span></header>
-                  <div class="lm-hero">
-                    <p class="lm-kicker">For trades</p>
-                    <h4>Jobs. Quotes. Bookings.<br>One live board.</h4>
-                    <button type="button">Start free trial</button>
-                  </div>
-                  <div class="lm-cards">
-                    <div><b>12</b><span>jobs today</span></div>
-                    <div><b>£4.2k</b><span>booked</span></div>
-                    <div><b>98%</b><span>on time</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="reel-meta">
-              <div class="reel-meta__top">
-                <span class="reel-n">02 / 04</span>
-                <span class="reel-tag">Booking app</span>
-              </div>
-              <h3 class="reel-title">TradeDesk</h3>
-              <p class="reel-desc">Booking and dispatch app for trades — enquiries in, slots confirmed, day view live.</p>
-              <div class="reel-btns">
-                <a class="reel-btn reel-btn--solid" href="portfolio.html#tradedesk">Details</a>
-                <a class="reel-btn" href="portfolio.html#tradedesk">Case study</a>
-                <a class="reel-btn" href="#contact">Get similar</a>
-              </div>
-            </div>
+          <article>
+            <h3>Business site</h3>
+            <small>From</small><strong>₹35,000</strong>
+            <ul>
+              <li>Up to five pages</li>
+              <li>Content management</li>
+              <li>Lead capture & analytics</li>
+            </ul>
+            <a class="btn" href="#contact" data-plan="Business site"
+              >Enquire
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" /></svg
+            ></a>
           </article>
-
-          <!-- 03 -->
-          <article class="reel" data-reel>
-            <div class="reel-frame">
-              <div class="reel-chrome" aria-hidden="true"><i></i><i></i><i></i><span>replybot.velox</span></div>
-              <div class="reel-screen reel-screen--mock">
-                <div class="landing-mock landing-mock--wa">
-                  <header class="lm-nav"><strong>ReplyBot</strong><span>Live</span></header>
-                  <div class="lm-wa">
-                    <div class="wa-bubble wa-in">Hi — free this week?</div>
-                    <div class="wa-bubble wa-out">Thu 10:00 or Fri 14:30?</div>
-                    <div class="wa-bubble wa-in">Thursday 10</div>
-                    <div class="wa-bubble wa-out">Booked. Reminder set.</div>
-                  </div>
-                  <p class="lm-foot">Auto-reply · Qualify · Book · Review ask</p>
-                </div>
-              </div>
-            </div>
-            <div class="reel-meta">
-              <div class="reel-meta__top">
-                <span class="reel-n">03 / 04</span>
-                <span class="reel-tag">WhatsApp automation</span>
-              </div>
-              <h3 class="reel-title">ReplyBot</h3>
-              <p class="reel-desc">WhatsApp flow that answers instantly, books the slot, then asks for a Google review.</p>
-              <div class="reel-btns">
-                <a class="reel-btn reel-btn--solid" href="portfolio.html#replybot">Details</a>
-                <a class="reel-btn" href="portfolio.html#replybot">Case study</a>
-                <a class="reel-btn" href="#contact">Get similar</a>
-              </div>
-            </div>
+          <article>
+            <h3>Online store</h3>
+            <small>From</small><strong>₹60,000</strong>
+            <ul>
+              <li>Shopify setup</li>
+              <li>Up to 20 products</li>
+              <li>Payments & shipping</li>
+            </ul>
+            <a class="btn" href="#contact" data-plan="Online store"
+              >Enquire
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" /></svg
+            ></a>
           </article>
-
-          <!-- 04 -->
-          <article class="reel" data-reel>
-            <div class="reel-frame">
-              <div class="reel-chrome" aria-hidden="true"><i></i><i></i><i></i><span>lumiere.studio</span></div>
-              <div class="reel-screen">
-                <img src="assets/moto3.png" alt="Lumière aesthetic studio landing preview" loading="lazy">
-              </div>
-            </div>
-            <div class="reel-meta">
-              <div class="reel-meta__top">
-                <span class="reel-n">04 / 04</span>
-                <span class="reel-tag">Clinic website</span>
-              </div>
-              <h3 class="reel-title">Lumière Studio</h3>
-              <p class="reel-desc">High-converting clinic site with booking, treatment pages and automated review requests.</p>
-              <div class="reel-btns">
-                <a class="reel-btn reel-btn--solid" href="portfolio.html#lumiere">Details</a>
-                <a class="reel-btn" href="portfolio.html#lumiere">Case study</a>
-                <a class="reel-btn" href="#contact">Get similar</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- View all -->
-          <article class="reel reel--all" data-reel>
-            <div class="reel-all">
-              <p class="reel-n">View all</p>
-              <h3>See every site<br>we've shipped</h3>
-              <p>Brand sites, booking apps, WhatsApp bots and more — full case notes on one page.</p>
-              <a class="reel-btn reel-btn--solid reel-btn--lg" href="portfolio.html">Open full portfolio →</a>
-            </div>
-          </article>
+        </div>
+      </section>
+      <section class="split wrap" id="faq">
+        <h2>Common <em>questions</em></h2>
+        <div>
+          <details>
+            <summary>How do we get started?</summary>
+            <p>
+              Send a short brief using the form below. We’ll reply within 24 hours to arrange a call,
+              then send a fixed quote and a delivery plan.
+            </p>
+          </details>
+          <details>
+            <summary>How long does a website take?</summary>
+            <p>
+              Allow 1–2 weeks for a landing page and 3–6 weeks for a larger build. Content readiness,
+              feedback and integrations affect timing.
+            </p>
+          </details>
+          <details>
+            <summary>Can you redesign my existing site?</summary>
+            <p>
+              Yes. We review your current site, keep useful content and plan redirects for any URLs that
+              change.
+            </p>
+          </details>
+          <details>
+            <summary>Who owns the website?</summary>
+            <p>
+              You receive the project files and account access after final payment. Third-party fonts,
+              apps and platforms remain subject to their own licenses.
+            </p>
+          </details>
+          <details>
+            <summary>Do you work internationally?</summary>
+            <p>Yes. We’re based in India and work worldwide through video calls and written updates.</p>
+          </details>
+        </div>
+      </section>
+      <section id="contact" class="sky">
+        <div class="wrap split">
+          <div>
+            <h2>Start a <em>project.</em></h2>
+            <p>Based in India. Working worldwide.</p>
+            <a href="mailto:hello@veloxweb.site"
+              >hello@veloxweb.site
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" /></svg
+            ></a>
           </div>
-        </div>
-
-        <div class="reels-ui" aria-hidden="true">
-          <div class="reels-dots" id="reels-dots"></div>
-          <div class="reels-hint">Swipe up</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION LINE DIVIDER -->
-  <div class="section-line"><div class="line-inner" data-line></div></div>
-
-  <!-- 03 SERVICES -->
-  <div id="services" class="section-block">
-    <div class="wrap">
-      <div class="ph">
-        <div class="s-head reveal">
-          <span class="lbl">02 · Services</span>
-          <h2 class="hdg">What I <span style="color:#FF6B00">build</span></h2>
-        </div>
-        <p class="bdy s-head-right reveal">Six specialisms — custom websites, e-commerce stores, Shopify shops, business automation, custom software, and taking offline businesses online.</p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">🌐</div>
-          <h3 class="service-title">Custom Website Development</h3>
-          <p class="service-desc">Business websites, landing pages, portfolio sites, and brochure sites — fast, mobile-first, built to convert visitors into enquiries.</p>
-          <ul class="service-points">
-            <li>Mobile-first &amp; SEO-ready</li>
-            <li>Clear call-to-action paths</li>
-            <li>You own the code &amp; domain</li>
-          </ul>
-        </div>
-
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">🛒</div>
-          <h3 class="service-title">E-Commerce Website</h3>
-          <p class="service-desc">Online stores with product catalogues, secure payment integration, and inventory management — built to sell around the clock.</p>
-          <ul class="service-points">
-            <li>Payment gateway integration</li>
-            <li>Product catalogue &amp; inventory</li>
-            <li>Order tracking &amp; management</li>
-          </ul>
-        </div>
-
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">🟢</div>
-          <h3 class="service-title">Shopify Website</h3>
-          <p class="service-desc">Complete Shopify store setup with custom themes, app integrations, and optimized checkout — ready to launch and scale.</p>
-          <ul class="service-points">
-            <li>Custom Shopify theme design</li>
-            <li>Apps &amp; integrations setup</li>
-            <li>Speed &amp; conversion optimized</li>
-          </ul>
-        </div>
-
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">⚡</div>
-          <h3 class="service-title">Business Automation</h3>
-          <p class="service-desc">WhatsApp bots, workflow automation, email sequences, and lead nurturing — so your business responds and follows up while you sleep.</p>
-          <ul class="service-points">
-            <li>WhatsApp bot &amp; auto-reply</li>
-            <li>Email sequences &amp; lead nurturing</li>
-            <li>Workflow &amp; process automation</li>
-          </ul>
-        </div>
-
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">🖥️</div>
-          <h3 class="service-title">Custom Software / Management System</h3>
-          <p class="service-desc">ERP, CRM, inventory, HR, billing — any management software built exactly around how your business actually works, not off-the-shelf.</p>
-          <ul class="service-points">
-            <li>ERP, CRM &amp; billing systems</li>
-            <li>Inventory &amp; HR management</li>
-            <li>Fully custom to your workflow</li>
-          </ul>
-        </div>
-
-        <div class="service-card reveal" data-slide-up>
-          <div class="service-icon">📍</div>
-          <h3 class="service-title">Make Business Online</h3>
-          <p class="service-desc">Take your offline business online — Google presence, online booking, social media integration, and digital visibility from scratch.</p>
-          <ul class="service-points">
-            <li>Google Business Profile setup</li>
-            <li>Online booking integration</li>
-            <li>Social media &amp; digital presence</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION LINE DIVIDER -->
-  <div class="section-line"><div class="line-inner" data-line></div></div>
-
-  <!-- 04 PROCESS -->
-  <div id="process" class="section-block">
-    <div class="wrap">
-      <div class="s-head reveal">
-        <span class="lbl">03 · Process</span>
-        <h2 class="hdg">From <span style="color:#FF6B00">first call</span><br>to live</h2>
-      </div>
-      <div class="proc-grid">
-        <div class="ps reveal" data-proc>
-          <span class="ps-n">01</span>
-          <div class="ps-t">Discovery</div>
-          <p>We map your goals and bottlenecks. Fixed quote before any build starts.</p>
-        </div>
-        <div class="ps reveal" data-proc>
-          <span class="ps-n">02</span>
-          <div class="ps-t">Build</div>
-          <p>Your site, app, or automation — connected to the tools you already use.</p>
-        </div>
-        <div class="ps reveal" data-proc>
-          <span class="ps-n">03</span>
-          <div class="ps-t">Test</div>
-          <p>You try it live on a test setup. Changes before real customers see it.</p>
-        </div>
-        <div class="ps reveal" data-proc>
-          <span class="ps-n">04</span>
-          <div class="ps-t">Launch</div>
-          <p>Go live with handover. It keeps running while you focus on the work.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- SECTION LINE DIVIDER -->
-  <div class="section-line"><div class="line-inner" data-line></div></div>
-
-  <!-- 05 CONTACT -->
-  <div id="contact" class="section-block">
-    <div class="wrap">
-      <div class="cg">
-        <div class="cm reveal" data-contact-left>
-          <span class="lbl">04 · Contact</span>
-          <h2 class="hdg">Let's talk about<br>your <span style="color:#FF6B00">project</span></h2>
-          <p class="bdy">India-based, founder-built — you deal with me directly. Fixed quotes, no handoffs. Reply within 24 hours.</p>
-          <p class="bdy" style="margin-top: 20px;">
-            <strong style="color: #000000; font-weight: 600;">On the discovery call:</strong><br>
-            A short review of your leads and ops, what to build first, and what it should cost. No pitch, no obligation.
-          </p>
-          <div class="cls" style="margin-top: 28px;">
-            <div class="cl">
-              <div class="ci">✉</div>
-              <span>hello@veloxweb.site</span>
-            </div>
-            <div class="cl">
-              <div class="ci">🌐</div>
-              <span>veloxweb.site</span>
-            </div>
-            <div class="cl">
-              <div class="ci">📍</div>
-              <span>India · Available Worldwide</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="fb reveal" data-contact-form>
-          <form action="https://formspree.io/f/mojkzkev" method="POST">
-            <div class="fr">
-              <div class="fg">
-                <label class="fl">First Name</label>
-                <input class="fi" type="text" name="first_name" placeholder="John" required>
-              </div>
-              <div class="fg">
-                <label class="fl">Last Name</label>
-                <input class="fi" type="text" name="last_name" placeholder="Smith" required>
-              </div>
-            </div>
-            <div class="fg">
-              <label class="fl">Email</label>
-              <input class="fi" type="email" name="email" placeholder="you@business.in" required>
-            </div>
-            <div class="fg">
-              <label class="fl">Business Type</label>
-              <select class="fsel" name="business_type" required>
-                <option value="">Select your industry...</option>
-                <option>Trades (Plumber, Electrician, Builder, Contractor)</option>
-                <option>Professional Services (Solicitor, Accountant, Consultant)</option>
-                <option>Health &amp; Beauty (Dental Clinic, Salon, Therapy)</option>
-                <option>Food &amp; Hospitality (Cafe, Restaurant, Bakery)</option>
-                <option>Retail &amp; Local Commerce</option>
-                <option>SaaS &amp; Tech Products</option>
-                <option>B2B Services &amp; Logistics</option>
-                <option>Workflow Automation &amp; Web App</option>
-                <option>Other Growing Business</option>
-              </select>
-            </div>
-            <div class="fg">
-              <label class="fl">What do you need?</label>
-              <textarea class="fta" name="message" placeholder="Tell me about your business and what you're looking for (website, custom app, WhatsApp automation)..." required></textarea>
-            </div>
-            <div class="fg" style="display: flex; align-items: flex-start; gap: 10px;">
-              <input type="checkbox" name="gdpr" required style="margin-top: 4px; flex-shrink: 0; accent-color: var(--accent);">
-              <span style="font-size: 12px; color: var(--muted2); line-height: 1.6;">I agree to my data being stored and used to respond to my enquiry, in accordance with the <a href="#privacy" onclick="openPrivacyModal(event)" style="color: var(--accent); text-decoration: underline;">Privacy Policy</a>.</span>
-            </div>
-            <button type="submit" class="fsb">Send Message</button>
+          <form action="https://formspree.io/f/mojkzkev" method="post">
+            <label>Your name<input name="name" autocomplete="name" required /></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required /></label>
+            <label
+              >Project brief<textarea
+                name="message"
+                rows="3"
+                placeholder="What do you want to build?"
+                required
+              ></textarea>
+            </label>
+            <button class="btn">
+              Send enquiry
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 16 16 4M4 4h12v12" />
+              </svg>
+            </button>
+            <details>
+              <summary>Privacy</summary>
+              <p>
+                Formspree processes your name, email and brief so we can respond to your enquiry. Email
+                us to request access or deletion.
+              </p>
+            </details>
           </form>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="ft-inner">
-      <div class="ft-cta">
-        <div class="ft-cta__copy">
-          <p class="ft-eyebrow"><span class="ft-dot" aria-hidden="true"></span>Taking on new projects now</p>
-          <p class="ft-cta__q">Have a project in mind?<br><span>Let's talk it through.</span></p>
-        </div>
-        <div class="ft-cta__act">
-          <div class="ft-mail">
-            <a href="mailto:hello@veloxweb.site" id="ft-email">hello@veloxweb.site</a>
-            <button class="ft-copy" id="ft-copy" type="button">Copy</button>
-          </div>
-          <div class="ft-btns">
-            <a class="ft-btn ft-btn--solid" href="#contact">Book a free call <span aria-hidden="true">→</span></a>
-            <a class="ft-btn" href="mailto:hello@veloxweb.site">Email instead</a>
-          </div>
-          <p class="ft-note">A clear plan and fixed quote within 24 hours — no commitment.</p>
-        </div>
-      </div>
-
-      <div class="ft-grid">
-        <div class="ft-brand">
-          <a href="#" class="ft-logo">Velox<span>Web</span></a>
-          <p>Custom websites, business apps and WhatsApp automation for growing businesses — built directly with the founder since day one.</p>
-        </div>
-        <nav class="ft-col" aria-label="Services">
-          <h3>Services</h3>
-          <ul>
-            <li><a href="#services">Web design</a></li>
-            <li><a href="#services">E-commerce</a></li>
-            <li><a href="#services">Shopify</a></li>
-            <li><a href="#services">Business automation</a></li>
-            <li><a href="#services">Custom software</a></li>
-            <li><a href="#contact">Free audit</a></li>
-          </ul>
-        </nav>
-        <nav class="ft-col" aria-label="Work">
-          <h3>Work</h3>
-          <ul>
-            <li><a href="#portfolio">Selected work</a></li>
-            <li><a href="portfolio.html">Full portfolio</a></li>
-            <li><a href="portfolio.html#velocity-moto">Velocity Moto</a></li>
-            <li><a href="#process">How it works</a></li>
-          </ul>
-        </nav>
-        <nav class="ft-col" aria-label="Company">
-          <h3>Company</h3>
-          <ul>
-            <li><a href="#process">Process</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#privacy" onclick="openPrivacyModal(event)">Privacy policy</a></li>
-          </ul>
-        </nav>
-        <nav class="ft-col" aria-label="Contact">
-          <h3>Get in touch</h3>
-          <ul>
-            <li><a href="mailto:hello@veloxweb.site">hello@veloxweb.site</a></li>
-            <li><a href="https://veloxweb.site">veloxweb.site</a></li>
-            <li><a href="#contact">Book a call</a></li>
-          </ul>
-        </nav>
-      </div>
-
-      <div class="ft-office">
-        <div>
-          <h3>Studio</h3>
-          <address>India<br>Available nationwide &amp; worldwide</address>
-        </div>
-        <div>
-          <h3>Email</h3>
-          <a href="mailto:hello@veloxweb.site">hello@veloxweb.site</a>
-          <span class="ft-sub">Replies within 24 hours</span>
-        </div>
-        <div>
-          <h3>Local time</h3>
-          <span class="ft-time"><span id="ft-clock">—</span> IST</span>
-          <span class="ft-sub">India</span>
-        </div>
-        <div>
-          <h3>Delivery</h3>
-          <div class="ft-badges">
-            <span>Fixed quotes</span>
-            <span>GDPR aligned</span>
-            <span>Founder-built</span>
-            <span>Source ownership</span>
-          </div>
-        </div>
-      </div>
-
-      <p class="ft-word" aria-hidden="true">Velox Web</p>
-    </div>
-
-    <div class="ft-bar">
-      <div class="ft-bar__inner">
-        <span class="ft-legal">
-          <span>© 2026 Velox Web. All rights reserved.</span>
-          <a href="#privacy" onclick="openPrivacyModal(event)">Privacy policy</a>
-        </span>
-        <a href="#hero" id="toTop">Back to top <span aria-hidden="true">↑</span></a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- PRIVACY POLICY MODAL -->
-  <div id="privacy">
-    <div class="privacy-modal-box">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
-        <h2 style="font-family: var(--font-main); font-size: 32px; font-weight: 600; color: #000000; letter-spacing: -1px;">Privacy Policy</h2>
-        <button onclick="closePrivacyModal()" style="background: none; border: 1px solid rgba(0,0,0,0.15); color: rgba(0,0,0,0.5); padding: 8px 16px; border-radius: 6px; cursor: pointer; font-family: var(--font-main); font-size: 13px;">Close</button>
-      </div>
-      <div style="font-family: var(--font-main); font-size: 14px; font-weight: 300; color: rgba(0,0,0,0.65); line-height: 1.8;">
-        <p style="margin-bottom: 16px; color: rgba(0,0,0,0.4); font-size: 12px;">Last updated: October 2026</p>
-        <h3 style="font-size: 16px; font-weight: 600; color: #000000; margin: 24px 0 10px;">Who we are</h3>
-        <p style="margin-bottom: 16px;">Velox Web is an independent digital studio specializing in bespoke web design, custom applications, and business automation. Our website address is veloxweb.site. You can contact us at hello@veloxweb.site.</p>
-        <h3 style="font-size: 16px; font-weight: 600; color: #000000; margin: 24px 0 10px;">What data we collect</h3>
-        <p style="margin-bottom: 16px;">When you submit an enquiry via our contact form, we collect your name, email address, business type, and message details. We never sell or share your data with third parties.</p>
-        <h3 style="font-size: 16px; font-weight: 600; color: #000000; margin: 24px 0 10px;">How we use your data</h3>
-        <p style="margin-bottom: 16px;">We use the information you provide solely to respond to your enquiry, provide a personalized quote, and discuss potential digital projects. We do not use your information for spam or unsolicited marketing.</p>
-        <h3 style="font-size: 16px; font-weight: 600; color: #000000; margin: 24px 0 10px;">Cookies</h3>
-        <p style="margin-bottom: 16px;">Our website uses a strictly necessary cookie to remember your cookie consent preference. This cookie does not track you across the web or collect personal information.</p>
-        <h3 style="font-size: 16px; font-weight: 600; color: #000000; margin: 24px 0 10px;">Your rights</h3>
-        <p style="margin-bottom: 16px;">Under applicable privacy law, you have the right to request access to, correction of, or deletion of your personal information at any time. Simply email hello@veloxweb.site.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- COOKIE CONSENT BANNER -->
-  <div id="cookie-banner">
-    <span>We use cookies to ensure you get the best experience on our website. By using this site you agree to our <a href="#privacy" onclick="openPrivacyModal(event)" style="color: var(--accent); text-decoration: underline;">Privacy Policy</a>.</span>
-    <button onclick="acceptCookies()" style="background: var(--accent); color: #000000; border: none; padding: 9px 22px; border-radius: 6px; cursor: pointer; font-family: var(--font-main); font-size: 13px; font-weight: 600; white-space: nowrap; flex-shrink: 0;">Accept</button>
-  </div>
-
-  <!-- SCRIPT -->
-  <script src="script.js"></script>
-</body>
+        <footer>
+          <a class="logo" href="./" aria-label="Velox Web home"
+            ><svg viewBox="0 0 46 34" aria-hidden="true">
+              <path d="M0 2h11l8 17L30 2h6L17 32h-3zM39 2h7L27 32h-7z" /></svg
+            >Velox</a
+          ><span>© Velox Web</span><a href="#top">Back to top ↑</a>
+        </footer>
+      </section>
+    </main>
+  </body>
 </html>
