@@ -346,95 +346,14 @@ footer {
   scroll-margin-top: 35px;
 }
 .visual {
-  aspect-ratio: 1.55;
   border-radius: 14px;
   overflow: hidden;
-  display: grid;
-  place-items: center;
-  background: #16191d;
-  color: white;
-  font-size: 4.4vw;
-  letter-spacing: -0.07em;
-  transition: transform 0.4s;
-}
-a:hover .visual {
-  transform: translateY(-6px);
+  background: #ebeff4;
 }
 .visual img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-#tradedesk .visual {
-  background: #aec8ec;
-}
-.board,
-.chat {
-  display: grid;
-  gap: 0.6em;
-  font-size: clamp(12px, 1.2vw, 22px);
-  letter-spacing: -0.03em;
-  color: var(--ink);
-}
-.board {
-  background: white;
-  padding: 1.5em;
-  border-radius: 1em;
-  width: 60%;
-  box-shadow: 0 20px 45px #26416f33;
-  transform: rotate(-5deg);
-}
-.board span,
-.chat span {
-  padding: 0.55em 1em;
-  border-radius: 0.6em;
-  background: #eff4fb;
-}
-.board strong {
-  font-size: 1.45em;
-}
-#lumiere .visual {
-  background:
-    radial-gradient(ellipse at 75% 24%, #ffcdb4, transparent 50%),
-    linear-gradient(35deg, #56291e, #c28c73);
-  font-size: 7vw;
-}
-#replybot .visual {
-  background: #133732;
-}
-.chat {
-  width: 68%;
-}
-.chat span {
-  width: fit-content;
-  border-radius: 2em;
-  font-size: 1.2em;
-}
-.chat span:nth-child(2) {
-  justify-self: end;
-  background: #bef09c;
-}
-#northline .visual,
-#estateflow .visual {
-  background:
-    linear-gradient(#19213166, #19213188),
-    url(assets/building-angular-corner.jpg) center/cover;
-}
-#northline .visual {
-  font-family: Georgia;
-  letter-spacing: -0.04em;
-}
-#forgeco .visual {
-  color: #ff6e30;
-  font-weight: 900;
-}
-#spice-trail .visual {
-  background: #aa3117;
-  color: #ffdd86;
-  font-size: 6vw;
-}
-#estateflow .visual {
-  background-image: linear-gradient(#13235144, #13235177), url(assets/concrete-facade-sky.jpg);
+  height: auto;
 }
 .grid h3 {
   margin-top: 16px;
@@ -489,27 +408,79 @@ summary:after {
 details[open] summary:after {
   content: "−";
 }
+.price-heading, .saving, .price-heading label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.price-heading label {
+  width: auto;
+  margin: 0;
+}
+#currency {
+  font: inherit;
+  color: inherit;
+  border-radius: 2rem;
+  padding: 10px 16px;
+  background: transparent;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+#conversion {
+  color: #50555d;
+  font-size: 14px;
+}
 .plans {
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-bottom: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0 32px;
 }
 .plans article {
-  background: #ebeff4;
-  padding: 2.6vw;
+  display: flex;
+  flex-direction: column;
+  background: #e2efe7;
+  padding: clamp(20px, 1.8vw, 36px);
   border-radius: 16px;
+  font-size: 15px;
 }
-.plans article:nth-child(2) {
-  background: #c1dcfa;
+.plans article:nth-child(2) { background: #c1dcfa; }
+.plans article:nth-child(3) { background: #ebe4fa; }
+.plans article:nth-child(4) { background: #f9e4d2; }
+.plans h3 { font-size: clamp(22px, 1.7vw, 30px); }
+.plans .btn { margin-top: auto; }
+.saving { margin: 24px 0 4px; }
+.saving span {
+  padding: 4px 10px;
+  background: #ffffffa6;
+  border-radius: 1rem;
+  font-size: 13px;
 }
-.plans small {
-  display: block;
-  margin-top: 36px;
-}
-.plans strong {
-  font-size: clamp(32px, 3.6vw, 70px);
+.offer strong {
+  font-size: clamp(34px, 3vw, 56px);
   letter-spacing: -0.06em;
-  font-weight: 500;
+  font-weight: 550;
+}
+.rate-list table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.rate-list :is(td, th) {
+  padding: 14px 4px;
+  border-top: 1px solid var(--line);
+}
+.rate-list th:first-child { text-align: left; }
+.rate-list tbody th { font-weight: 450; }
+.rate-list del, .saving del { color: #444c56; }
+@media (max-width: 1150px) {
+  .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 660px) {
+  .plans { grid-template-columns: 1fr; }
+  .rate-list table { font-size: 14px; }
 }
 ul {
   list-style: none;
@@ -565,12 +536,7 @@ footer {
   .hero h1 {
     font-size: 10vw;
   }
-  .plans {
-    grid-template-columns: 1fr;
-  }
-  .plans article {
-    padding: 32px;
-  }
+
   .grid h3 {
     flex-wrap: wrap;
     gap: 4px;
@@ -581,9 +547,6 @@ footer {
   }
   .grid h3 .arrow {
     margin-left: auto;
-  }
-  .board {
-    width: 75%;
   }
 }
 @media (max-width: 740px) {
@@ -677,19 +640,6 @@ footer {
   h1 {
     font-size: 13vw;
   }
-  .visual {
-    font-size: 9vw;
-  }
-  #lumiere .visual,
-  #spice-trail .visual {
-    font-size: 14vw;
-  }
-  .board {
-    padding: 1em;
-    width: 70%;
-    gap: 0.4em;
-    font-size: clamp(10px, 3vw, 16px);
-  }
   footer span {
     display: none;
   }
@@ -707,4 +657,11 @@ footer {
     animation: none !important;
     transition: none !important;
   }
+}
+
+.grid .features {
+  font-size: 15px;
+  color: #50555d;
+  margin: 6px 0 0;
+  text-wrap: pretty;
 }

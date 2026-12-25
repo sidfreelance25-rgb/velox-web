@@ -52,3 +52,37 @@ sound?.addEventListener("click", async () => {
   sound.setAttribute("aria-pressed", String(!enabled));
   sound.lastElementChild.textContent = enabled ? "Sound off" : "Sound on";
 });
+
+const currency = document.querySelector("#currency");
+if (currency) {
+  const rupeesPerDollar = 85;
+  let manuallySelected = false;
+  function showPrices(code) {
+    currency.value = code;
+    const usd = code === "USD";
+    const format = new Intl.NumberFormat(usd ? "en-US" : "en-IN", {
+      style: "currency",
+      currency: code,
+      maximumFractionDigits: usd ? 2 : 0,
+    });
+    document.querySelectorAll("[data-inr]").forEach((amount) => {
+      amount.textContent = format.format(Number(amount.dataset.inr) / (usd ? rupeesPerDollar : 1));
+    });
+    document.querySelector("#conversion").textContent = usd
+      ? "Estimated USD prices at ₹" + rupeesPerDollar + " per US dollar."
+      : "Prices in Indian rupees.";
+  }
+
+  currency.addEventListener("change", () => {
+    manuallySelected = true;
+    showPrices(currency.value);
+  });
+  fetch("/api/currency", { cache: "no-store" })
+    .then((response) => response.ok ? response.json() : null)
+    .then((result) => {
+      if (!manuallySelected && result?.currency === "USD") showPrices("USD");
+    })
+    .catch(() => {
+      // Keep the INR prices in the HTML when location is unavailable.
+    });
+}

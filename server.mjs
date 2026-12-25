@@ -1,3 +1,4 @@
+import currency from './api/currency.js';
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +23,7 @@ const MIME_TYPES = {
 
 const server = http.createServer((req, res) => {
   let cleanUrl = req.url.split('?')[0];
+  if (cleanUrl === '/api/currency') return currency(req, res);
   if (cleanUrl === '/') cleanUrl = '/index.html';
 
   const filePath = path.join(__dirname, cleanUrl);
