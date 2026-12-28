@@ -22,7 +22,7 @@ let suggestion = "";
 document.querySelectorAll("[data-plan]").forEach((link) => {
   link.addEventListener("click", () => {
     if (brief.value && brief.value !== suggestion) return;
-    suggestion = link.closest(".plans")
+    suggestion = link.closest(".plans, .care-plan")
       ? "I’m interested in the " + link.dataset.plan.toLowerCase() + " package. "
       : "I’m interested in a project similar to " + link.dataset.plan + ". ";
     brief.value = suggestion;
